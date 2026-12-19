@@ -1,0 +1,11 @@
+{
+  "universe_usage_history": [],
+  "assignment_cast_snapshots": {
+    "2026-12-19T14:08:10.645+01:00": {
+      "universe": "descriptive",
+      "agents": ["Ubuntu"]
+    }
+  },
+  "transaction_id": "034aee10-88a9-42a1-a857-0a61fe201122",
+  "registry_revision": 1
+}

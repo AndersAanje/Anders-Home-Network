@@ -1,0 +1,17 @@
+{
+  "schema": "squad-agent-provenance/v1",
+  "schema_version": 1,
+  "revision": 1,
+  "generated_at": "1970-01-01T00:00:00.000Z",
+  "agents": {
+    "ubuntu": {
+      "name": "Ubuntu",
+      "role": "Ubuntu / Linux Systems Specialist",
+      "universe": "descriptive",
+      "legacy_named": false,
+      "status": "active",
+      "charter": ".squad/agents/ubuntu/charter.md"
+    }
+  },
+  "transaction_id": "034aee10-88a9-42a1-a857-0a61fe201122"
+}
