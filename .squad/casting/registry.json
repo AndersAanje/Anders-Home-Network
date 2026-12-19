@@ -11,6 +11,30 @@
       "legacy_named": false,
       "status": "active",
       "charter": ".squad/agents/ubuntu/charter.md"
+    },
+    "home-assistant": {
+      "name": "Home Assistant",
+      "role": "Home Assistant Specialist",
+      "universe": "descriptive",
+      "legacy_named": false,
+      "status": "active",
+      "charter": ".squad/agents/home-assistant/charter.md"
+    },
+    "unifi": {
+      "name": "UniFi",
+      "role": "UniFi OS Server / Network Specialist",
+      "universe": "descriptive",
+      "legacy_named": false,
+      "status": "active",
+      "charter": ".squad/agents/unifi/charter.md"
+    },
+    "pfsense": {
+      "name": "pfSense",
+      "role": "pfSense / Firewall & Router Specialist",
+      "universe": "descriptive",
+      "legacy_named": false,
+      "status": "active",
+      "charter": ".squad/agents/pfsense/charter.md"
     }
   },
   "transaction_id": "034aee10-88a9-42a1-a857-0a61fe201122"

@@ -4,6 +4,14 @@
     "2026-12-19T14:08:10.645+01:00": {
       "universe": "descriptive",
       "agents": ["Ubuntu"]
+    },
+    "2026-12-19T15:58:30.631+01:00": {
+      "universe": "descriptive",
+      "agents": ["Home Assistant", "UniFi"]
+    },
+    "2026-12-19T16:11:12.763+01:00": {
+      "universe": "descriptive",
+      "agents": ["pfSense"]
     }
   },
   "transaction_id": "034aee10-88a9-42a1-a857-0a61fe201122",

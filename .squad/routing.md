@@ -7,6 +7,9 @@ How to decide who handles what.
 | Work Type | Route To | Examples |
 |-----------|----------|----------|
 | Ubuntu / Linux server issues | Ubuntu | Failed Ubuntu upgrade, apt/dpkg repair, systemd diagnostics, SSH server setup |
+| Home Assistant issues | Home Assistant | Integration setup/reconfigure, automations, dashboards, device/service troubleshooting |
+| UniFi OS Server / network issues | UniFi | Controller install/backup/restore, device adoption, VLAN/DHCP/firewall, UniFi Network config |
+| pfSense / firewall / router issues | pfSense | Firewall rules, NAT, VLANs, routing, DHCP/DNS, VPN, pfSense backups |
 
 Preset installation adds concrete routes for the configured team. Add or edit rows
 here only when their agent names also exist in the casting registry.
